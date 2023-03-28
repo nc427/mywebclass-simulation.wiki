@@ -8,8 +8,7 @@ Welcome to the mywebclass-simulation wiki!
 [insert link here]
 
 ## Khush's tasks doc link
-[insert link here]
-
+(https://docs.google.com/presentation/d/1hUjTMXemPvjAfnn2A0X50RlSDcPMLLeZZfLnswPC_iI/edit#slide=id.p)
 ## Nickole's tasks doc link
 [insert link here] 
 
